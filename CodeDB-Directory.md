@@ -51,3 +51,7 @@ TOTM = 'Temp Off Market
 
 RNTD: Rental seller or buyer side is DE agent. 
 RNTO: Rental no DE agent involved
+
+#New Development control field
+ISNULL(P.NEW_DEV, '') != 'Y'
+and ISNULL(B.NEW_DEV_YN, '') != 'Y'
