@@ -18,7 +18,8 @@ Date_list from listing = on marekt day 不一定ＯＮ　ＭＡＲＫＥＴ
 Date_Publish from lising = formally on the market by brokers
 
 Price_current = last price on the market 
-Price_Sale from listing = closing price
+-- Price_Sale from listing = closing price  Price_Sale from Broker's report and not confirmed by ACRES. 
+   Limo.propmain.SREA in ('A') represent that the closing price has been confirmed by ACRES. 
 
 Prop_Type from listing = Property type and its sale type
 4 category
